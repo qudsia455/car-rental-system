@@ -1,0 +1,208 @@
+﻿@{
+    ViewData["Title"] = "Admin Dashboard";
+    Layout = null;
+    var users = ViewBag.Users as List<CarRentalSystem.Models.Users>;
+    var rentals = ViewBag.Rentals as List<CarRentalSystem.Models.Rental>;
+    var cars = ViewBag.Cars as List<CarRentalSystem.Models.Car>;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental Admin Panel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/Dashboard.css" />
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-md-2 sidebar d-flex flex-column">
+                <h4>Car Rental</h4>
+                <nav class="nav flex-column">
+                    <a class="nav-link active" data-bs-toggle="tab" href="#addCar"><i class="fas fa-plus"></i> Add Car</a>
+                    <a class="nav-link" data-bs-toggle="tab" href="#cars"><i class="fas fa-car"></i> Manage Cars</a>
+                    <a class="nav-link" data-bs-toggle="tab" href="#rentals"><i class="fas fa-file-contract"></i> Rentals</a>
+                    <a class="nav-link" data-bs-toggle="tab" href="#users"><i class="fas fa-users"></i> Users</a>
+                </nav>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-md-10 p-4">
+                <!-- Header Bar -->
+                <div class="header-bar">
+                    <h3>Admin Dashboard</h3>
+                    <div>
+                        <span class="me-3">Welcome, Admin</span>
+                        <form method="post" asp-action="Logout" style="display:inline;">
+                            <button class="logout-btn btn btn-secondary btn-sm">Logout</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="tab-content">
+                    <!-- Add Car -->
+                    <div class="tab-pane fade show active" id="addCar">
+                        <div class="card p-4">
+                            <h3 class="mb-3">Add Car</h3>
+                            <form asp-action="AddCar" method="post">
+                                <div class="row mb-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Brand</label>
+                                        <input type="text" class="form-control" name="Brand" placeholder="Car Brand" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Car Name</label>
+                                        <input type="text" class="form-control" name="Name" placeholder="Car Name" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Specifications</label>
+                                    <input type="text" class="form-control" name="Specs" placeholder="Car details" required>
+                                </div>
+                                <div class="row mb-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Price per Day</label>
+                                        <input type="number" class="form-control" name="Price" placeholder="Price in $" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Image URL</label>
+                                        <input type="text" class="form-control" name="ImageUrl" placeholder="/images/Brand-folder/Pic-number.jpg" required>
+                                    </div>
+                                </div>
+                                <button class="btn btn-primary">Add Car</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Cars -->
+                    <div class="tab-pane fade" id="cars">
+                        <div class="card p-4">
+                            <h3 class="mb-3">Manage Cars</h3>
+                            <table class="table table-hover align-middle">
+                                <thead>
+                                    <tr>
+                                        <th>#</th>
+                                        <th>Brand</th>
+                                        <th>Name</th>
+                                        <th>Specs</th>
+                                        <th>Price/Day</th>
+                                        <th>Image</th>
+                                        <th>Rented?</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @if (cars != null && rentals != null)
+                                    {
+                                        int index = 1;
+                                        foreach (var car in cars)
+                                        {
+                                            var isRented = rentals.Any(r => r.CarName == car.Name && !r.Returned) ? "Yes" : "No";
+                                            <tr>
+                                                <td>@index</td>
+                                                <td>@car.Brand</td>
+                                                <td>@car.Name</td>
+                                                <td>@car.Specs</td>
+                                                <td>$@car.Price</td>
+                                                <td><img src="@car.ImageUrl" alt="Car" width="80"></td>
+                                                <td>@isRented</td>
+                                                <td>
+                                                    <form asp-action="DeleteCar" method="post" style="display:inline;">
+                                                        <input type="hidden" name="id" value="@car.Id" />
+                                                        <button class="btn btn-danger btn-sm"><i class="fas fa-trash"></i></button>
+                                                    </form>
+                                                </td>
+                                            </tr>
+                                            index++;
+                                        }
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Rentals -->
+                    <div class="tab-pane fade" id="rentals">
+                        <div class="card p-4">
+                            <h3 class="mb-3">Rental Records</h3>
+                            <table class="table table-striped align-middle">
+                                <thead>
+                                    <tr>
+                                        <th>Id</th>
+                                        <th>Email</th>
+                                        <th>Car</th>
+                                        <th>Start</th>
+                                        <th>End</th>
+                                        <th>Total</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @if (rentals != null && users != null)
+                                    {
+                                        int rIndex = 1;
+                                        foreach (var rental in rentals)
+                                        {
+                                            var user = users.FirstOrDefault(u => u.Id == rental.UserId);
+                                            <tr>
+                                                <td>@rIndex</td>
+                                                <td>@(user?.Email ?? "Unknown")</td>
+                                                <td>@rental.CarName</td>
+                                                <td>@rental.RentedDate.ToString("yyyy-MM-dd")</td>
+                                                <td>@rental.DueDate.ToString("yyyy-MM-dd")</td>
+                                                <td>$@rental.Cost</td>
+                                            </tr>
+                                            rIndex++;
+                                        }
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Users -->
+                    <div class="tab-pane fade" id="users">
+                        <div class="card p-4">
+                            <h3 class="mb-3">All Users</h3>
+                            <table class="table table-bordered align-middle">
+                                <thead>
+                                    <tr>
+                                        <th>Id</th>
+                                        <th>Name</th>
+                                        <th>Email</th>
+                                        <th>CNIC</th>
+                                        <th>Driver License</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @if (users != null)
+                                    {
+                                        int uIndex = 1;
+                                        foreach (var user in users)
+                                        {
+                                            <tr>
+                                                <td>@uIndex</td>
+                                                <td>@user.FullName</td>
+                                                <td>@user.Email</td>
+                                                <td>@user.CNIC</td>
+                                                <td>@user.DriverLicense</td>
+                                            </tr>
+                                            uIndex++;
+                                        }
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

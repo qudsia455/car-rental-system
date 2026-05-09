@@ -1,0 +1,940 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\views\\userpanel\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\views\\userpanel\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\views\\shared\\_accountlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\views\\shared\\_accountlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\views\\cars\\_carspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\views\\cars\\_carspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\views\\account\\verifyemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\views\\account\\verifyemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\viewmodels\\verifyemailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\viewmodels\\verifyemailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\viewmodels\\userpanelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\viewmodels\\userpanelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\viewmodels\\changepasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\viewmodels\\changepasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\models\\rental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\models\\rental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\controllers\\userpanelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\controllers\\userpanelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\wwwroot\\js\\dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\wwwroot\\js\\dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\wwwroot\\js\\panel.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\wwwroot\\js\\panel.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\wwwroot\\js\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\wwwroot\\js\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\wwwroot\\css\\panel.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\wwwroot\\css\\panel.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\wwwroot\\css\\dashboard.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\wwwroot\\css\\dashboard.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\wwwroot\\css\\account.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\wwwroot\\css\\account.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20251004093727_carsspecfixfinal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20251004093727_carsspecfixfinal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20251003143844_allcarsimgsdone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20251003143844_allcarsimgsdone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20250928062039_addcnicanddriverlicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20250928062039_addcnicanddriverlicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\carrentalsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\carrentalsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20250927073226_innit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20250927073226_innit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20250927202301_makerentalidnullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20250927202301_makerentalidnullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20250927201234_updaterentalmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20250927201234_updaterentalmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20250927193018_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20250927193018_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20250929160315_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20250929160315_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20250929154933_userpanelshit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20250929154933_userpanelshit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20251002165957_v9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20251002165957_v9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20251002170443_carsseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20251002170443_carsseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20251003142541_carimagesdone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20251003142541_carimagesdone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20251003115109_picturefixtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20251003115109_picturefixtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20251003111510_carsupdated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20251003111510_carsupdated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|c:\\users\\lazyb\\source\\repos\\carrentalsystem\\carrentalsystem\\migrations\\20251004093006_carsspecsfix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249C1D8D-A398-4E06-864D-7E86F1A6776F}|CarRentalSystem\\CarRentalSystem.csproj|solutionrelative:carrentalsystem\\migrations\\20251004093006_carsspecsfix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "App.js",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\wwwroot\\js\\App.js",
+              "RelativeDocumentMoniker": "CarRentalSystem\\wwwroot\\js\\App.js",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\wwwroot\\js\\App.js",
+              "RelativeToolTip": "CarRentalSystem\\wwwroot\\js\\App.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAM4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-24T18:13:49.185Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.css",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\wwwroot\\css\\App.css",
+              "RelativeDocumentMoniker": "CarRentalSystem\\wwwroot\\css\\App.css",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\wwwroot\\css\\App.css",
+              "RelativeToolTip": "CarRentalSystem\\wwwroot\\css\\App.css",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAowIQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-24T17:05:58.063Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Dashboard.css",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\wwwroot\\css\\Dashboard.css",
+              "RelativeDocumentMoniker": "CarRentalSystem\\wwwroot\\css\\Dashboard.css",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\wwwroot\\css\\Dashboard.css",
+              "RelativeToolTip": "CarRentalSystem\\wwwroot\\css\\Dashboard.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-03T15:00:25.485Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "CarRentalSystem\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAANAAAAAAAAAAAAAAANAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T15:08:56.228Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CarRentalSystem\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAPABAAAAPa2NTtARwEIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T13:51:14.025Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\UserPanel\\Index.cshtml",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Views\\UserPanel\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\UserPanel\\Index.cshtml",
+              "RelativeToolTip": "CarRentalSystem\\Views\\UserPanel\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T15:59:31.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "CarRentalSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\appsettings.json",
+              "RelativeToolTip": "CarRentalSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-26T16:18:09.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Program.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Program.cs",
+              "RelativeToolTip": "CarRentalSystem\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwFsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T17:50:55.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "CarRentalSystem\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T17:45:48.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "CarRentalSystem\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T10:59:50.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CarRentalSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T10:04:30.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_AccountLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Shared\\_AccountLayout.cshtml",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Views\\Shared\\_AccountLayout.cshtml",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Shared\\_AccountLayout.cshtml",
+              "RelativeToolTip": "CarRentalSystem\\Views\\Shared\\_AccountLayout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAgAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T09:21:46.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_CarsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Cars\\_CarsPartial.cshtml",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Views\\Cars\\_CarsPartial.cshtml",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Cars\\_CarsPartial.cshtml",
+              "RelativeToolTip": "CarRentalSystem\\Views\\Cars\\_CarsPartial.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T16:28:20.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VerifyEmail.cshtml",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Account\\VerifyEmail.cshtml",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Views\\Account\\VerifyEmail.cshtml",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Account\\VerifyEmail.cshtml",
+              "RelativeToolTip": "CarRentalSystem\\Views\\Account\\VerifyEmail.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T12:21:51.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "CarRentalSystem\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAwwDIAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T11:02:53.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "CarRentalSystem\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T09:03:07.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Views\\Account\\ChangePassword.cshtml",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeToolTip": "CarRentalSystem\\Views\\Account\\ChangePassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T12:25:04.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "VerifyEmailViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\ViewModels\\VerifyEmailViewModel.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\ViewModels\\VerifyEmailViewModel.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\ViewModels\\VerifyEmailViewModel.cs",
+              "RelativeToolTip": "CarRentalSystem\\ViewModels\\VerifyEmailViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T08:21:00.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserPanelViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\ViewModels\\UserPanelViewModel.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\ViewModels\\UserPanelViewModel.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\ViewModels\\UserPanelViewModel.cs",
+              "RelativeToolTip": "CarRentalSystem\\ViewModels\\UserPanelViewModel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA9wA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T16:59:10.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "CarRentalSystem\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAADwvyUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T07:53:39.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "CarRentalSystem\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T07:48:44.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ChangePasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\ViewModels\\ChangePasswordViewModel.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\ViewModels\\ChangePasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\ViewModels\\ChangePasswordViewModel.cs",
+              "RelativeToolTip": "CarRentalSystem\\ViewModels\\ChangePasswordViewModel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T08:21:48.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Models\\Users.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Models\\Users.cs",
+              "RelativeToolTip": "CarRentalSystem\\Models\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T17:40:44.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Rental.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Models\\Rental.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Models\\Rental.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Models\\Rental.cs",
+              "RelativeToolTip": "CarRentalSystem\\Models\\Rental.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T18:54:44.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "CarRentalSystem\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T17:45:26.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Models\\Car.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Models\\Car.cs",
+              "RelativeToolTip": "CarRentalSystem\\Models\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T16:56:20.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserPanelController.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Controllers\\UserPanelController.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Controllers\\UserPanelController.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Controllers\\UserPanelController.cs",
+              "RelativeToolTip": "CarRentalSystem\\Controllers\\UserPanelController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowCEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T15:44:30.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CarRentalSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAIwB4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T17:04:19.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CarsController.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Controllers\\CarsController.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Controllers\\CarsController.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Controllers\\CarsController.cs",
+              "RelativeToolTip": "CarRentalSystem\\Controllers\\CarsController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:03:11.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "CarRentalSystem\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAIwBgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:07:52.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "CarRentalSystem\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAYwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:02:18.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Dashboard.js",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\wwwroot\\js\\Dashboard.js",
+              "RelativeDocumentMoniker": "CarRentalSystem\\wwwroot\\js\\Dashboard.js",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\wwwroot\\js\\Dashboard.js",
+              "RelativeToolTip": "CarRentalSystem\\wwwroot\\js\\Dashboard.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-03T15:03:45.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "panel.js",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\wwwroot\\js\\panel.js",
+              "RelativeDocumentMoniker": "CarRentalSystem\\wwwroot\\js\\panel.js",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\wwwroot\\js\\panel.js",
+              "RelativeToolTip": "CarRentalSystem\\wwwroot\\js\\panel.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-26T16:11:14.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "panel.css",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\wwwroot\\css\\panel.css",
+              "RelativeDocumentMoniker": "CarRentalSystem\\wwwroot\\css\\panel.css",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\wwwroot\\css\\panel.css",
+              "RelativeToolTip": "CarRentalSystem\\wwwroot\\css\\panel.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-29T17:49:11.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Account.css",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\wwwroot\\css\\Account.css",
+              "RelativeDocumentMoniker": "CarRentalSystem\\wwwroot\\css\\Account.css",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\wwwroot\\css\\Account.css",
+              "RelativeToolTip": "CarRentalSystem\\wwwroot\\css\\Account.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-27T09:25:30.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20251004093727_CarsSpecFixFinal.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251004093727_CarsSpecFixFinal.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20251004093727_CarsSpecFixFinal.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251004093727_CarsSpecFixFinal.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20251004093727_CarsSpecFixFinal.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T09:37:27.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CarRentalSystem\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDIAAAC8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T17:45:06.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20251004093006_CarsSpecsFix.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251004093006_CarsSpecsFix.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20251004093006_CarsSpecsFix.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251004093006_CarsSpecsFix.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20251004093006_CarsSpecsFix.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T09:30:06.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20251003142541_CarImagesDone.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251003142541_CarImagesDone.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20251003142541_CarImagesDone.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251003142541_CarImagesDone.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20251003142541_CarImagesDone.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAgwAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:25:41.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20251003143844_allCarsImgsDone.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251003143844_allCarsImgsDone.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20251003143844_allCarsImgsDone.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251003143844_allCarsImgsDone.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20251003143844_allCarsImgsDone.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:38:44.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20251003115109_picturefixtest.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251003115109_picturefixtest.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20251003115109_picturefixtest.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251003115109_picturefixtest.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20251003115109_picturefixtest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:51:10.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20251003111510_CarsUpdated.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251003111510_CarsUpdated.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20251003111510_CarsUpdated.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251003111510_CarsUpdated.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20251003111510_CarsUpdated.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:15:10.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20251002165957_V9.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251002165957_V9.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20251002165957_V9.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251002165957_V9.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20251002165957_V9.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T16:59:57.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20251002170443_CarsSeeding.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251002170443_CarsSeeding.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20251002170443_CarsSeeding.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20251002170443_CarsSeeding.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20251002170443_CarsSeeding.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:04:44.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAgwGgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T17:45:29.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "CarRentalSystem\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T17:45:53.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "CarRentalSystem\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T17:45:53.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20250929160315_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20250929160315_InitialCreate.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20250929160315_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20250929160315_InitialCreate.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20250929160315_InitialCreate.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T16:03:15.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20250929154933_userpanelshit.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20250929154933_userpanelshit.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20250929154933_userpanelshit.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20250929154933_userpanelshit.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20250929154933_userpanelshit.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T15:49:34.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20250928062039_AddCNICAndDriverLicense.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20250928062039_AddCNICAndDriverLicense.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20250928062039_AddCNICAndDriverLicense.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20250928062039_AddCNICAndDriverLicense.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20250928062039_AddCNICAndDriverLicense.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvyQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T06:20:39.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20250927202301_MakeRentalIdNullable.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20250927202301_MakeRentalIdNullable.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20250927202301_MakeRentalIdNullable.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20250927202301_MakeRentalIdNullable.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20250927202301_MakeRentalIdNullable.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:23:01.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20250927201234_UpdateRentalModel.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20250927201234_UpdateRentalModel.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20250927201234_UpdateRentalModel.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20250927201234_UpdateRentalModel.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20250927201234_UpdateRentalModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:12:34.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "20250927193018_Init.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20250927193018_Init.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20250927193018_Init.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20250927193018_Init.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20250927193018_Init.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T19:30:18.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20250927073226_innit.cs",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20250927073226_innit.cs",
+              "RelativeDocumentMoniker": "CarRentalSystem\\Migrations\\20250927073226_innit.cs",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\Migrations\\20250927073226_innit.cs",
+              "RelativeToolTip": "CarRentalSystem\\Migrations\\20250927073226_innit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T07:32:26.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CarRentalSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\CarRentalSystem.csproj",
+              "RelativeDocumentMoniker": "CarRentalSystem\\CarRentalSystem.csproj",
+              "ToolTip": "C:\\Users\\lazyb\\source\\repos\\CarRentalSystem\\CarRentalSystem\\CarRentalSystem.csproj",
+              "RelativeToolTip": "CarRentalSystem\\CarRentalSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-26T17:21:28.725Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

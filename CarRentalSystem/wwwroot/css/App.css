@@ -1,0 +1,1132 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500&display=swap');
+
+
+
+/* Scroll bar */
+html::-webkit-scrollbar {
+display: none;
+}
+html {
+scrollbar-width: none; 
+}
+body.modal-open {
+overflow: hidden;
+}
+
+
+.hidden {
+display: none;
+}
+/* End Scroll bar */
+
+/* End Login button */
+.login-button {
+display: flex;
+align-items: center;
+padding: 6px 18px;
+text-decoration: none;
+font-size: 16px;
+color: white;
+background: #A04836;
+transition: 0.5s;
+box-shadow: 4px 4px 0 black;
+transform: skewX(-15deg);
+border: none;
+cursor: pointer;
+}
+
+.login-button:hover {
+box-shadow: 6px 6px 0 #fbc638;
+}
+
+.login-button .span {
+transform: skewX(15deg);
+}
+
+.login-button .second {
+width: 15px;
+margin-left: 10px;
+display: flex;
+align-items: center; 
+transition: 0.5s;
+}
+
+.login-button:hover .second {
+margin-right: 25px; 
+}
+
+.login-button .one {
+transition: 0.4s;
+transform: translateX(-60%);
+}
+
+.login-button .two {
+transition: 0.5s;
+transform: translateX(-30%);
+}
+
+.login-button:hover .three {
+animation: color_anim 1s infinite 0.2s;
+}
+
+.login-button:hover .one {
+transform: translateX(0%);
+animation: color_anim 1s infinite 0.6s;
+}
+
+.login-button:hover .two {
+transform: translateX(0%);
+animation: color_anim 1s infinite 0.4s;
+}
+
+@keyframes color_anim {
+0% {
+fill: white;
+}
+
+50% {
+fill: #fbc638;
+}
+
+100% {
+fill: white;
+}
+}
+
+/* End Login button */
+
+/* Navbar */
+.navbar {
+
+height: 80px;
+margin: 20px;
+border-radius: 20px;
+padding: 20px;
+background-color: #fff;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+}
+.navbar-brand {
+font-weight: 600;
+font-size: 1.5rem;
+color: #A04836;
+transition: color 0.3s ease;
+font-family: 'Dancing Script', cursive;
+}
+.navbar-toggler {
+border: none;
+font-size: 1.25rem;
+}
+.navbar-toggler:focus , .btn-close:focus {
+outline: none;
+box-shadow: none;
+}
+.nav-link {
+font-weight: 500;
+color: #000;
+transition: color 0.3s ease;
+position: relative;
+}
+.nav-link:hover , .nav-link:active {
+color: #000;
+}
+.nav-link::before{
+content : "";
+position: absolute;
+bottom : 0;
+left : 50%;
+transform : translateX(-50%);
+width: 0;
+height: 2px;
+background-color: #B7594D;
+visibility: hidden;
+transition: all 0.3s ease-in-out;
+}
+
+.nav-link:hover::before , .nav-link:active::before {
+visibility: visible;
+width: 100%;
+}
+.nav-link.active-link {
+color: #000;
+}
+.nav-link.active-link::before {
+visibility: visible;
+width: 100%;
+}
+/* End nav bar */
+
+/* Hero section */
+.hero-section {
+width: 100%;
+height: 90vh;
+position: relative;
+overflow: hidden;
+}
+.hero-section img {
+height: 100vh;
+object-fit: cover;
+}
+.hero-section::before{
+content: "";
+position: absolute;
+top: 0;
+left: 0;
+bottom: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background-color: rgba(0, 0, 0, 0.5);
+z-index: -1;
+}
+/* End hero section */
+
+
+
+
+.offcanvas-body {
+padding-left: 25px;  
+padding-right: 15px; 
+}
+
+.offcanvas-header {
+padding-left: 25px;
+}
+
+.offcanvas-title {
+font-family: 'Dancing Script', cursive; 
+font-size: 1.8rem;
+color: #A04836; 
+}
+
+.carousel-caption.custom-caption {
+color: white;
+text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+.left-center {
+left: 10%;
+top: 50%;
+transform: translateY(-50%);
+text-align: left;
+}
+
+.right-center {
+right: 10%;
+top: 50%;
+transform: translateY(-50%);
+text-align: right;
+}
+
+.center-middle {
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+text-align: center;
+}
+
+.top-left {
+top: 15%;
+left: 10%;
+text-align: left;
+}
+
+.top-right {
+top: 15%;
+right: 10%;
+text-align: right;
+}
+
+.bottom-right {
+top: 70%;
+right: 10%;
+transform: translateY(-50%);
+text-align: right;
+}
+
+.carousel-caption.custom-caption h2 {
+font-family: 'Dancing Script', cursive;
+color: #A04836;
+font-weight: 700;
+font-size: 2.2rem; 
+letter-spacing: 0.5px;
+}
+
+.carousel-caption.custom-caption p {
+font-family: 'Inter', sans-serif;
+font-size: 0.95rem; 
+color: #fff;
+line-height: 1.5;
+text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+.mid-section {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+align-items: flex-start;
+gap: 20px;
+padding: 40px 20px;
+background: url('/images/real coll.jpg') no-repeat center center/cover;
+color: white;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+min-height: 95vh;
+width: 100%;
+text-align: center;
+align-items: stretch;
+padding-bottom: 100px;
+}
+
+.mid-section h1 {
+width: 100%;
+text-align: center;
+margin-top: 20px;
+margin-bottom: 15px;
+font-size: 2.5rem;
+font-weight: bold;
+min-height: 10px ;
+padding-top: 30px;
+font-family: 'Dancing Script', cursive;
+}
+
+.line-fix {
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.card1 {
+flex: 0 1 250px; 
+transition: transform 0.3s ease;
+transform: translateZ(0);
+will-change: transform;
+}
+.card-content{
+background: rgba(255, 255, 255, 0.08);
+padding: 20px;
+border-radius: 20px;
+box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+backdrop-filter: blur(10px);
+transition: box-shadow 0.3s ease;
+align-items: center;
+display: flex;
+justify-content: center;
+flex-direction: column;
+width: 100%;
+height: 100%;
+transform: translateZ(0);
+will-change: box-shadow;
+}
+
+.card1:hover {
+transform: translateY(-10px) translateZ(0);
+}
+
+.card1:hover .card-content {
+box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+.circle {
+width: 120px;
+height: 120px;
+border-radius: 50%;
+overflow: hidden;
+margin: 0 auto 15px;
+box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+display: flex;
+align-items: center;
+justify-content: center;
+background: white;
+}
+
+.circle img {
+width: 100%;        
+height: 100%;     
+object-fit: contain; 
+padding: 10px;       
+}
+
+.card1 span {
+margin: 5px 0;
+}
+
+.card1 span:first-of-type {
+font-size: 1.3rem;
+font-weight: bold;
+}
+
+.card1 span:last-of-type {
+font-size: 0.9rem;
+color: #ddd;
+}
+
+.third-section {
+min-height: 80vh;
+background: #B7594D;
+padding: 60px 30px;
+color: white;
+background: url('/images/third4.jpg') no-repeat center center/cover;
+}
+
+
+.list-group {
+background: transparent;
+}
+
+.list-group-item {
+background: rgba(30, 30, 30, 0.25); 
+color: white;
+border: 1px solid rgba(255, 255, 255, 0.15);
+border-radius: 10px;
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+transition: all 0.3s ease;
+backdrop-filter: blur(10px) saturate(180%); 
+-webkit-backdrop-filter: blur(10px) saturate(180%);
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+
+.list-group-item:hover,
+.list-group-item:focus {
+background: rgba(255, 255, 255, 0.18);
+transform: translateY(-3px);
+box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+.list-group-item.active {
+background-color: #A04836;
+border-color: #A04836;
+transform: scale(1.03);
+box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+
+.list-group-item.active:hover {
+background-color: #B7594D;
+transform: scale(1.03);
+}
+
+
+.list-group-item:first-child {
+background: transparent !important;
+border: none !important;
+color: #fff;
+font-weight: 700;
+font-size: 1.3rem;
+text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5); 
+box-shadow: none !important;
+backdrop-filter: none !important;
+margin-bottom: 20px;
+text-align: center; 
+}
+
+
+#logo-display {
+padding: 20px;
+border-radius: 10px;
+background: transparent; 
+box-shadow: none;
+transition: all 0.3s ease;
+}
+
+#logo-display.active {
+background: rgba(255, 255, 255, 0.15);
+box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+backdrop-filter: blur(10px);
+}
+
+#logo-display img {
+max-height: 200px;
+object-fit: contain;
+}
+
+.img-container {
+margin-top: 20px;
+padding-bottom: 30px;
+}
+
+@keyframes slideUpFadeIn {
+0% {
+opacity: 0;
+transform: translateY(20px);
+}
+100% {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+@keyframes slideLeftFade {
+0% {
+opacity: 0;
+transform: translateX(-50px);
+}
+100% {
+opacity: 1;
+transform: translateX(0);
+}
+}
+
+#confirm-btn {
+position: relative;
+width: 100px;
+padding: 8px 0;
+border: none;
+border-radius: 10px;
+background: #A04836;
+color: white;
+font-weight: 500;
+text-align: center;
+cursor: pointer;
+box-shadow: 0 4px 0 #000000;
+transition: top 0.1s ease, box-shadow 0.1s ease, background 0.3s ease;
+animation: slideUpFadeIn 0.6s ease forwards;
+}
+
+
+#confirm-btn:hover {
+top: -2px; 
+box-shadow: 0 6px 0 #000000;
+background: #B7594D;
+color: white;
+}
+
+
+#confirm-btn:active {
+top: 4px !important;
+box-shadow: 0 0 0 #000000;
+background: #A04836;
+color: white;
+}
+s
+.list-container {
+padding-top: 15px
+}
+
+.list-container h1{
+font-family: 'Dancing Script', cursive;
+text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+font-weight: bold;
+}
+
+.car-card {
+background: rgba(255, 255, 255, 0.15);
+backdrop-filter: blur(12px);
+-webkit-backdrop-filter: blur(12px);
+border-radius: 15px;
+padding: 15px;
+box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+transform: translateZ(0);  
+will-change: transform;
+height: 100%;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+}
+
+.car-card:hover {
+transform: translateY(+8px) translateZ(0); 
+box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.car-card img {
+border-radius: 10px;
+margin-bottom: 15px;
+width: 100%;
+height: 200px;
+object-fit: cover;
+will-change: transform;
+}
+
+.card-body {
+text-align: center;
+}
+
+.btn-primary {
+border-radius: 25px;
+padding: 8px 20px;
+margin-top: auto;
+}
+.about-us{
+padding-top: 50px;
+}
+.car-card {
+opacity: 0;
+animation: fadeInAnim 0.8s ease forwards;
+}
+
+@keyframes fadeInAnim {
+from {
+opacity: 0;
+}
+to {
+opacity: 1;
+}
+}
+
+.cars-cards-section {
+background: url('/images/porsche-back.jpg') no-repeat center center/cover;
+background-attachment: fixed;
+animation: FadeInAnim 1s ease ease-in forwards;
+box-sizing: border-box;
+padding-bottom: 60px;
+bottom: -20px;
+min-height: 124vh !important;
+}
+
+.cars-cards-section h1 {
+color: white;
+text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+font-family: 'Dancing Script', cursive;
+font-weight: bold;
+}
+
+.cars-cards-section h5 , p {
+color: white;
+text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+
+}
+
+#cars-section {
+opacity: 0;
+transition: opacity 0.6s ease;
+will-change: transform;
+
+}
+
+.card-title {
+animation: slideUpFadeIn 1s ease forwards;
+margin-bottom: 8px;
+}
+
+.card-text {
+animation: slideUpFadeIn 1s ease forwards;
+margin-bottom: 8px;
+}
+
+/* Return and book button of cards */
+.btn-book, .btn-return {
+position: relative;
+display: inline-block;
+padding: 8px 16px; 
+border-radius: 20px;
+font-size: 13px; 
+font-weight: 500;
+color: white;
+text-decoration: none;
+background: #A04836;
+border: none;
+cursor: pointer;
+transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.3s ease, color 0.3s ease;
+box-shadow: 0 4px 0 #000000; 
+}
+
+.btn-book {
+margin-right: 10px;
+}
+
+
+.btn-book:hover, .btn-return:hover {
+transform: translateY(2px);
+box-shadow: 0 2px 0 #000000; 
+background: #B7594D;
+color: white;
+}
+
+
+.btn-book:active, .btn-return:active {
+transform: translateY(6px);
+box-shadow: 0 0px 0 #000000;
+background: #A04836;
+color: white;
+}
+/* End Return and book button of cards */
+
+/* Info section */
+.featurette-divider {
+margin: 5rem 0;
+border-top: 1px solid rgba(0, 0, 0, 0);
+width: 2px;
+
+}
+.featurette-heading {
+font-weight: 300;
+line-height: 1;
+letter-spacing: -.05rem;
+font-size: 2.5rem;
+}
+.featurette img {
+width: 500px;
+height: 500px;
+object-fit: cover;
+}
+/* End info section */
+
+/* Footer section */
+.footer {
+background: black;
+backdrop-filter: blur(10px);
+color: #ddd;
+border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-sections {
+display: flex;
+justify-content: space-around; 
+align-items: center;
+flex-wrap: wrap; 
+}
+.footer-box1 {
+flex: 0 0 auto; 
+width: 20%;     
+min-width: 10px;
+padding-left: 20px;
+}
+
+.footer .social-link {
+color: #ddd;
+margin-right: 15px;
+transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.footer .social-link:hover {
+color: #0dcaf0;
+transform: scale(1.1);
+}
+
+.footer hr {
+margin: 2rem 0;
+border-color: rgba(255, 255, 255, 0.2);
+}
+
+.footer-box2 {
+flex: 0 0 auto; 
+width: 20%;     
+min-width: 10px;
+padding-right: 26px;
+padding-left: 10px;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+justify-content: center;
+}
+
+.footer-box3 {
+flex: 0 0 auto; 
+width: 20%;     
+min-width: 10px;
+padding-left: 20px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+}
+
+.some-sheesh{
+padding-left: 30px;
+}
+.img-sheesh{
+box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+border-radius: 50px;
+}
+
+.about-us {
+background: url('/images/back.jpg') no-repeat center center/cover;
+margin-top: -10px;
+}
+
+.journey {
+font-family: 'Dancing Script', cursive;
+color: #b44e39;
+}
+
+.text-muted {
+color: #ffffff !important;
+text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+.lead {
+color: #ffffff !important;
+}
+
+
+.fade-in {
+opacity: 0;
+transform: translateY(20px);
+transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+opacity: 1;
+transform: translateY(0);
+}
+/* End footer section  */
+
+/* Crousal Build */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+background-color: rgba(255, 255, 255, 0); 
+border-radius: 50%;
+padding: 20px; 
+}
+.carousel-control-prev {
+left: 5px;
+}
+.carousel-control-next {
+right: 5px; 
+}
+#carsCarousel .carousel-inner {
+min-height: 800px;  
+}
+#toyotaCarousel .carousel-inner {
+min-height: 800px; 
+}
+
+#toyota-cards-section {
+background: url('/images/toyota-back.jpg') no-repeat center center/cover;
+background-attachment: fixed;
+animation: FadeInAnim 1s ease ease-in forwards;
+box-sizing: border-box;
+padding-bottom: 60px;
+bottom: -20px;
+}
+
+#bmwCarousel .carousel-inner {
+min-height: 800px; 
+}
+
+#bmw-cards-section {
+background: url('/images/bmw-back.jpg') no-repeat center center/cover;
+background-attachment: fixed;
+animation: FadeInAnim 1s ease ease-in forwards;
+box-sizing: border-box;
+padding-bottom: 60px;
+bottom: -20px;
+}
+
+#fordCarousel .carousel-inner {
+min-height: 800px; 
+}
+
+#ford-cards-section {
+background: url('/images/ford-back.jpg') no-repeat center center/cover;
+background-attachment: fixed;
+animation: FadeInAnim 1s ease ease-in forwards;
+box-sizing: border-box;
+padding-bottom: 60px;
+bottom: -20px;
+}
+
+#mercedesCarousel .carousel-inner {
+min-height: 800px; 
+}
+#mercedes-cards-section {
+background: url('/images/mercede-back.jpg') no-repeat center center/cover;
+background-attachment: fixed;
+animation: FadeInAnim 1s ease ease-in forwards;
+box-sizing: border-box;
+padding-bottom: 60px;
+bottom: -20px;
+}
+
+.carousel-control-next-icon {
+margin-left: 60px;
+}
+
+.carousel-control-prev-icon {
+margin-right: 60px;
+}
+
+
+.cars-cards-section .carousel-inner,
+.cars-cards-section .carousel-item {
+min-height: 800px; 
+}
+/* End build */
+
+/* Pitcture indicators of crousel */
+.custom-indicators [data-bs-target] {
+width: 30px;
+height: 5px;
+margin: 0 5px;
+background-color: #6b6868;
+border: none;
+border-radius: 10px;
+transition: background-color 0.3s;
+}
+
+.custom-indicators {
+bottom: 110px;
+}
+
+.custom-indicators .active {
+background-color: brown;
+}
+
+@media (max-width: 576px) {
+.offcanvas.offcanvas-end {
+width: 300px;
+background-color: #f8f1ec;
+color: #333;
+border-radius: 15px 0 0 15px;
+}
+}
+
+@media (min-width: 577px) {
+.offcanvas.offcanvas-end {
+width: 300px;
+background-color: #f8f1ec;
+color: #333;
+border-radius: 15px 0 0 15px;
+}
+}
+/* End indicators */
+   
+
+/* Pop up CSS freaking annoying */
+.modal-overlay {
+display: none; 
+position: fixed;
+inset: 0;
+background: rgba(0,0,0,0.6);
+backdrop-filter: blur(5px);
+justify-content: center;
+align-items: center;
+z-index: 9999;
+animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal-content {
+background: rgba(255, 255, 255, 0.15); 
+border-radius: 12px;
+padding: 20px;
+padding-top: 50px;
+width: 500px;
+max-height: 90vh;
+overflow-y: auto; 
+text-align: center;
+position: relative;
+backdrop-filter: blur(12px) saturate(180%);
+-webkit-backdrop-filter: blur(12px) saturate(180%);
+border: 1px solid rgba(255, 255, 255, 0.233); 
+box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+animation: popIn 0.3s ease-in-out;
+}
+
+
+.modal-content::-webkit-scrollbar {
+width: 10px;
+}
+.modal-content::-webkit-scrollbar-track {
+background: rgba(255,255,255,0.05);
+border-radius: 10px;
+}
+.modal-content::-webkit-scrollbar-thumb {
+background: linear-gradient(180deg, #a04836, #b7594d);
+border-radius: 10px;
+}
+.modal-content::-webkit-scrollbar-thumb:hover {
+background: linear-gradient(180deg, #b7594d, #a04836);
+}
+
+
+.modal-car-img {
+max-width: 100%;
+border-radius: 10px;
+margin-bottom: 15px;
+box-shadow: 2px 2px 8px black;
+}
+
+#modal-car-name {
+font-family: 'Rampart One', sans-serif;
+font-size: 20px;
+font-weight: bold;
+margin: 10px;
+color: white;
+text-shadow: 2px 2px 8px black;
+}
+
+.close-btn {
+position: absolute;
+right: 15px;
+top: 10px;
+font-size: 24px;
+cursor: pointer;
+margin-bottom: 14px;
+margin-top: -5px;
+color: white;
+transition: 0.2s ease-in-out;
+}
+
+.close-btn:hover {
+transform: scale(1.2);
+color: #B7594D;
+}
+
+
+.submit-btn,
+.confirm-return-btn {
+display: inline-flex;
+justify-content: center;
+align-items: center;
+padding: 10px 45px; 
+font-family: 'Poppins', sans-serif;
+font-size: 20px; 
+font-weight: bold;
+color: white;
+background: #a04836;
+text-decoration: none;
+border: none;
+cursor: pointer;
+box-shadow: 6px 6px 0 black; 
+transform: skewX(-15deg);
+transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
+will-change: transform, box-shadow;
+}
+
+.submit-btn span,
+.confirm-return-btn span {
+transform: skewX(15deg);
+display: inline-block;
+}
+
+
+.submit-btn:hover,
+.confirm-return-btn:hover {
+transform: translateY(-3px) skewX(-15deg);
+box-shadow: 10px 10px 0 black; 
+color: white;
+background: #b7594d;
+}
+
+.submit-btn:active,
+.confirm-return-btn:active {
+transform: translateY(6px) skewX(-15deg);
+box-shadow: 2px 2px 0 black;
+background: #a04836;
+color: white;
+}
+
+#errors {
+font-size: 15px;
+margin-top: 20px;
+margin-bottom: 0px;
+text-align: start;
+color: red;
+display: none;
+}
+
+.form-group {
+position: relative;
+margin: 20px 0;
+}
+.form-group input {
+width: 100%;
+height: 50px;
+padding: 12px 10px;
+border: 1px solid #ccc;
+border-radius: 6px;
+background: rgba(255, 255, 255, 0.8);
+outline: none;
+font-size: 16px;
+transition: all 0.2s ease-in-out;
+box-shadow: 2px 2px 8px black;
+margin-top: 10px;
+}
+.form-group input:focus {
+border-color: #a04836;
+box-shadow: 0 0 6px rgba(160,72,54,0.5);
+}
+.form-group label {
+position: absolute;
+left: 12px;
+top: 25px;
+padding: 0 4px;
+color: #000000b2;
+font-size: 14px;
+transition: 0.2s ease all;
+pointer-events: none;
+}
+.form-group input:focus + label,
+.form-group input:not(:placeholder-shown) + label {
+top: -15px;
+left: 8px;
+font-size: 14px;
+color: #ffffff;
+}
+
+
+@keyframes fadeIn {
+from { opacity: 0; }
+to { opacity: 1; }
+}
+@keyframes popIn {
+from { transform: translateY(-15px) scale(0.95); opacity: 0; }
+to { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+.manage-btn,
+.out-btn {
+background-color: #A04836;
+color: white;
+padding: 10px 20px;
+border: none;
+border-radius: 20px;
+text-decoration: none;
+font-size: 14px;
+cursor: pointer;
+position: relative;
+transition: all 0.2s ease;
+box-shadow: 4px 4px 0px black; 
+}
+
+
+.manage-btn {
+margin-right: 8px;
+}
+
+
+.manage-btn:hover,
+.out-btn:hover {
+background-color: #A04836; 
+transform: translateY(-3px);
+box-shadow: 6px 6px 0px black;
+}
+
+.manage-btn:active,
+.out-btn:active {
+transform: translateY(3px);
+box-shadow: 1px 1px 0px black;
+}
+
+.not-available {
+position: relative;
+display: inline-block;
+padding: 8px 16px;
+border-radius: 20px;
+font-size: 13px;
+font-weight: 500;
+color: #f0e6e4; 
+text-decoration: none;
+background: #7d3f2d;
+border: none;
+cursor: not-allowed;
+pointer-events: none;
+transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.3s ease, color 0.3s ease;
+box-shadow: 0 2px 0 #000000; 
+opacity: 0.7;
+margin-right: 10px;
+}
+
+
+.not-available:active {
+transform: translateY(2px);
+box-shadow: 0 0px 0 #000000;
+}
+
+
+.not-available:hover {
+background: #875041; 
+}

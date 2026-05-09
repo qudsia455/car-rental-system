@@ -1,0 +1,705 @@
+{
+  "module": "Car Booking Module",
+  "scope": "booking-return",
+  "include_db_context": false,
+  "files": {
+    "cs": [
+      "Controllers/HomeController.cs",
+      "Models/Rental.cs"
+    ],
+    "cshtml": []
+  },
+  "totals": {
+    "loc": {
+      "csharp": {
+        "physical": 170,
+        "blank": 32,
+        "comment_only": 4,
+        "code": 134
+      },
+      "cshtml": {
+        "physical": 0,
+        "blank": 0,
+        "non_blank": 0
+      },
+      "all_physical": 170,
+      "all_blank": 32,
+      "all_non_blank": 138
+    },
+    "halstead": {
+      "counts": {
+        "n1_distinct_operators": 46,
+        "n2_distinct_operands": 104,
+        "N1_total_operators": 459,
+        "N2_total_operands": 245
+      },
+      "metrics": {
+        "vocabulary": 150.0,
+        "length": 704.0,
+        "volume": 5089.0883581091,
+        "difficulty": 54.18269230769231,
+        "effort": 275740.5086340844,
+        "time_seconds": 15318.917146338024,
+        "bugs": 1.6963627860363668
+      },
+      "operator_occurrences": [
+        {
+          "token": ";",
+          "count": 76
+        },
+        {
+          "token": ".",
+          "count": 55
+        },
+        {
+          "token": "(",
+          "count": 44
+        },
+        {
+          "token": ")",
+          "count": 44
+        },
+        {
+          "token": "=",
+          "count": 28
+        },
+        {
+          "token": "{",
+          "count": 28
+        },
+        {
+          "token": "}",
+          "count": 28
+        },
+        {
+          "token": "public",
+          "count": 18
+        },
+        {
+          "token": "get",
+          "count": 11
+        },
+        {
+          "token": "set",
+          "count": 11
+        },
+        {
+          "token": "string",
+          "count": 11
+        },
+        {
+          "token": "return",
+          "count": 10
+        },
+        {
+          "token": "using",
+          "count": 9
+        },
+        {
+          "token": "[",
+          "count": 8
+        },
+        {
+          "token": "]",
+          "count": 8
+        },
+        {
+          "token": "==",
+          "count": 7
+        },
+        {
+          "token": "if",
+          "count": 6
+        },
+        {
+          "token": ",",
+          "count": 5
+        },
+        {
+          "token": "=>",
+          "count": 5
+        },
+        {
+          "token": "var",
+          "count": 5
+        },
+        {
+          "token": "&&",
+          "count": 3
+        },
+        {
+          "token": "false",
+          "count": 3
+        },
+        {
+          "token": "int",
+          "count": 3
+        },
+        {
+          "token": "new",
+          "count": 3
+        },
+        {
+          "token": "private",
+          "count": 3
+        },
+        {
+          "token": "readonly",
+          "count": 3
+        },
+        {
+          "token": "<",
+          "count": 2
+        },
+        {
+          "token": ">",
+          "count": 2
+        },
+        {
+          "token": "class",
+          "count": 2
+        },
+        {
+          "token": "namespace",
+          "count": 2
+        },
+        {
+          "token": "!",
+          "count": 1
+        },
+        {
+          "token": "!=",
+          "count": 1
+        },
+        {
+          "token": "+",
+          "count": 1
+        },
+        {
+          "token": ":",
+          "count": 1
+        },
+        {
+          "token": "?.",
+          "count": 1
+        },
+        {
+          "token": "??",
+          "count": 1
+        },
+        {
+          "token": "bool",
+          "count": 1
+        },
+        {
+          "token": "char",
+          "count": 1
+        },
+        {
+          "token": "decimal",
+          "count": 1
+        },
+        {
+          "token": "do",
+          "count": 1
+        },
+        {
+          "token": "null",
+          "count": 1
+        },
+        {
+          "token": "static",
+          "count": 1
+        },
+        {
+          "token": "string?",
+          "count": 1
+        },
+        {
+          "token": "true",
+          "count": 1
+        },
+        {
+          "token": "while",
+          "count": 1
+        },
+        {
+          "token": "||",
+          "count": 1
+        }
+      ],
+      "operand_occurrences": [
+        {
+          "token": "rental",
+          "count": 15
+        },
+        {
+          "token": "r",
+          "count": 11
+        },
+        {
+          "token": "TempData",
+          "count": 9
+        },
+        {
+          "token": "_context",
+          "count": 9
+        },
+        {
+          "token": "\"Index\"",
+          "count": 8
+        },
+        {
+          "token": "RedirectToAction",
+          "count": 8
+        },
+        {
+          "token": "rentalId",
+          "count": 7
+        },
+        {
+          "token": "\"Error\"",
+          "count": 6
+        },
+        {
+          "token": "Returned",
+          "count": 6
+        },
+        {
+          "token": "[Required]",
+          "count": 6
+        },
+        {
+          "token": "Rentals",
+          "count": 5
+        },
+        {
+          "token": "userId",
+          "count": 5
+        },
+        {
+          "token": "DateTime",
+          "count": 4
+        },
+        {
+          "token": "HomeController",
+          "count": 4
+        },
+        {
+          "token": "IActionResult",
+          "count": 4
+        },
+        {
+          "token": "RentalId",
+          "count": 4
+        },
+        {
+          "token": "UserId",
+          "count": 4
+        },
+        {
+          "token": "Any",
+          "count": 3
+        },
+        {
+          "token": "CarName",
+          "count": 3
+        },
+        {
+          "token": "RentedDate",
+          "count": 3
+        },
+        {
+          "token": "System",
+          "count": 3
+        },
+        {
+          "token": "_random",
+          "count": 3
+        },
+        {
+          "token": "phone",
+          "count": 3
+        },
+        {
+          "token": "\"Please check your rental ID and phone number.<br>Try again.\"",
+          "count": 2
+        },
+        {
+          "token": "\"Success\"",
+          "count": 2
+        },
+        {
+          "token": "0",
+          "count": 2
+        },
+        {
+          "token": "AppDbContext",
+          "count": 2
+        },
+        {
+          "token": "CarRentalSystem.Models",
+          "count": 2
+        },
+        {
+          "token": "ClaimTypes",
+          "count": 2
+        },
+        {
+          "token": "Claims",
+          "count": 2
+        },
+        {
+          "token": "Days",
+          "count": 2
+        },
+        {
+          "token": "DueDate",
+          "count": 2
+        },
+        {
+          "token": "FindFirst",
+          "count": 2
+        },
+        {
+          "token": "ILogger",
+          "count": 2
+        },
+        {
+          "token": "Id",
+          "count": 2
+        },
+        {
+          "token": "IsNullOrEmpty",
+          "count": 2
+        },
+        {
+          "token": "NameIdentifier",
+          "count": 2
+        },
+        {
+          "token": "Next",
+          "count": 2
+        },
+        {
+          "token": "Now",
+          "count": 2
+        },
+        {
+          "token": "Phone",
+          "count": 2
+        },
+        {
+          "token": "Random",
+          "count": 2
+        },
+        {
+          "token": "Rental",
+          "count": 2
+        },
+        {
+          "token": "SaveChanges",
+          "count": 2
+        },
+        {
+          "token": "Security",
+          "count": 2
+        },
+        {
+          "token": "User",
+          "count": 2
+        },
+        {
+          "token": "Value",
+          "count": 2
+        },
+        {
+          "token": "View",
+          "count": 2
+        },
+        {
+          "token": "[Authorize]",
+          "count": 2
+        },
+        {
+          "token": "[HttpPost]",
+          "count": 2
+        },
+        {
+          "token": "_logger",
+          "count": 2
+        },
+        {
+          "token": "alreadyRented",
+          "count": 2
+        },
+        {
+          "token": "context",
+          "count": 2
+        },
+        {
+          "token": "hasActiveRental",
+          "count": 2
+        },
+        {
+          "token": "logger",
+          "count": 2
+        },
+        {
+          "token": "\"Car is not rented.<br>Please book first.\"",
+          "count": 1
+        },
+        {
+          "token": "\"Car returned successfully!\"",
+          "count": 1
+        },
+        {
+          "token": "\"Please return your booked car first.\"",
+          "count": 1
+        },
+        {
+          "token": "\"This car is already rented and not yet returned!\"",
+          "count": 1
+        },
+        {
+          "token": "\"You did not rent this car.\"",
+          "count": 1
+        },
+        {
+          "token": "$\"Booking Confirmed! Rental ID: {rental.RentalId}\"",
+          "count": 1
+        },
+        {
+          "token": "$\"{prefix}-{number}\"",
+          "count": 1
+        },
+        {
+          "token": "'A'",
+          "count": 1
+        },
+        {
+          "token": "10000",
+          "count": 1
+        },
+        {
+          "token": "26",
+          "count": 1
+        },
+        {
+          "token": "3",
+          "count": 1
+        },
+        {
+          "token": "99999",
+          "count": 1
+        },
+        {
+          "token": "Activity",
+          "count": 1
+        },
+        {
+          "token": "Add",
+          "count": 1
+        },
+        {
+          "token": "AddDays",
+          "count": 1
+        },
+        {
+          "token": "Address",
+          "count": 1
+        },
+        {
+          "token": "Book",
+          "count": 1
+        },
+        {
+          "token": "CarRentalSystem.Controllers",
+          "count": 1
+        },
+        {
+          "token": "CarRentalSystem.Data",
+          "count": 1
+        },
+        {
+          "token": "Clear",
+          "count": 1
+        },
+        {
+          "token": "Controller",
+          "count": 1
+        },
+        {
+          "token": "Cost",
+          "count": 1
+        },
+        {
+          "token": "Current",
+          "count": 1
+        },
+        {
+          "token": "Enumerable",
+          "count": 1
+        },
+        {
+          "token": "Error",
+          "count": 1
+        },
+        {
+          "token": "ErrorViewModel",
+          "count": 1
+        },
+        {
+          "token": "FirstOrDefault",
+          "count": 1
+        },
+        {
+          "token": "HttpContext",
+          "count": 1
+        },
+        {
+          "token": "Index",
+          "count": 1
+        },
+        {
+          "token": "Microsoft.AspNetCore.Authorization",
+          "count": 1
+        },
+        {
+          "token": "Microsoft.AspNetCore.Mvc",
+          "count": 1
+        },
+        {
+          "token": "Microsoft.AspNetCore.Mvc.ModelBinding",
+          "count": 1
+        },
+        {
+          "token": "Range",
+          "count": 1
+        },
+        {
+          "token": "RequestId",
+          "count": 1
+        },
+        {
+          "token": "Return",
+          "count": 1
+        },
+        {
+          "token": "Select",
+          "count": 1
+        },
+        {
+          "token": "System.ComponentModel.DataAnnotations",
+          "count": 1
+        },
+        {
+          "token": "System.ComponentModel.DataAnnotations.Schema",
+          "count": 1
+        },
+        {
+          "token": "System.Diagnostics",
+          "count": 1
+        },
+        {
+          "token": "ToArray",
+          "count": 1
+        },
+        {
+          "token": "TraceIdentifier",
+          "count": 1
+        },
+        {
+          "token": "[Column(TypeName = \"decimal(18,2)\")]",
+          "count": 1
+        },
+        {
+          "token": "[Key]",
+          "count": 1
+        },
+        {
+          "token": "[RegularExpression(@\"^\\d{11}$\", ErrorMessage = \"Phone must be 11 digits\")]",
+          "count": 1
+        },
+        {
+          "token": "[ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]",
+          "count": 1
+        },
+        {
+          "token": "[StringLength(100)]",
+          "count": 1
+        },
+        {
+          "token": "[StringLength(200)]",
+          "count": 1
+        },
+        {
+          "token": "_",
+          "count": 1
+        },
+        {
+          "token": "number",
+          "count": 1
+        },
+        {
+          "token": "prefix",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "per_file": {
+    "Controllers/HomeController.cs": {
+      "type": "cs",
+      "loc": {
+        "physical": 129,
+        "blank": 23,
+        "comment_only": 4,
+        "code": 102
+      },
+      "halstead_counts": {
+        "n1_distinct_operators": 41,
+        "n2_distinct_operands": 93,
+        "N1_total_operators": 352,
+        "N2_total_operands": 213
+      },
+      "halstead_metrics": {
+        "vocabulary": 134.0,
+        "length": 565.0,
+        "volume": 3992.340392608641,
+        "difficulty": 46.95161290322581,
+        "effort": 187446.82069167346,
+        "time_seconds": 10413.712260648526,
+        "bugs": 1.330780130869547
+      }
+    },
+    "Models/Rental.cs": {
+      "type": "cs",
+      "loc": {
+        "physical": 41,
+        "blank": 9,
+        "comment_only": 0,
+        "code": 32
+      },
+      "halstead_counts": {
+        "n1_distinct_operators": 17,
+        "n2_distinct_operands": 25,
+        "N1_total_operators": 107,
+        "N2_total_operands": 32
+      },
+      "halstead_metrics": {
+        "vocabulary": 42.0,
+        "length": 139.0,
+        "volume": 749.5321217662478,
+        "difficulty": 10.88,
+        "effort": 8154.909484816776,
+        "time_seconds": 453.05052693426535,
+        "bugs": 0.24984404058874926
+      }
+    }
+  },
+  "notes": {
+    "loc": "C# LOC includes code/comment separation; Razor LOC is physical+blank+non-blank only.",
+    "halstead": "Operators=keywords/operators/punctuation; Operands=identifiers+string/number literals; comments ignored."
+  }
+}

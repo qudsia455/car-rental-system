@@ -1,0 +1,287 @@
+{
+  "module": "Car Booking Module",
+  "include_db_context": false,
+  "files": {
+    "cs": [
+      "Controllers/HomeController.cs",
+      "Controllers/CarsController.cs",
+      "Controllers/UserPanelController.cs",
+      "Controllers/AdminController.cs",
+      "Models/Rental.cs",
+      "Models/Car.cs",
+      "Models/Users.cs",
+      "ViewModels/UserPanelViewModel.cs"
+    ],
+    "cshtml": [
+      "Views/Home/Index.cshtml",
+      "Views/Cars/_CarsPartial.cshtml",
+      "Views/UserPanel/Index.cshtml",
+      "Views/Admin/Dashboard.cshtml"
+    ]
+  },
+  "totals": {
+    "loc": {
+      "csharp": {
+        "physical": 429,
+        "blank": 66,
+        "comment_only": 19,
+        "code": 344
+      },
+      "cshtml": {
+        "physical": 869,
+        "blank": 67,
+        "non_blank": 802
+      },
+      "all_physical": 1298,
+      "all_blank": 133,
+      "all_non_blank": 1165
+    },
+    "halstead": {
+      "counts": {
+        "n1_distinct_operators": 51,
+        "n2_distinct_operands": 189,
+        "N1_total_operators": 1167,
+        "N2_total_operands": 614
+      },
+      "metrics": {
+        "vocabulary": 240.0,
+        "length": 1781.0,
+        "volume": 14082.172150778772,
+        "difficulty": 82.84126984126985,
+        "effort": 1166585.0230938797,
+        "time_seconds": 64810.27906077109,
+        "bugs": 4.694057383592924
+      }
+    }
+  },
+  "per_file": {
+    "Controllers/HomeController.cs": {
+      "type": "cs",
+      "loc": {
+        "physical": 129,
+        "blank": 23,
+        "comment_only": 4,
+        "code": 102
+      },
+      "halstead_counts": {
+        "n1_distinct_operators": 41,
+        "n2_distinct_operands": 93,
+        "N1_total_operators": 352,
+        "N2_total_operands": 213
+      },
+      "halstead_metrics": {
+        "vocabulary": 134.0,
+        "length": 565.0,
+        "volume": 3992.340392608641,
+        "difficulty": 46.95161290322581,
+        "effort": 187446.82069167346,
+        "time_seconds": 10413.712260648526,
+        "bugs": 1.330780130869547
+      }
+    },
+    "Controllers/CarsController.cs": {
+      "type": "cs",
+      "loc": {
+        "physical": 33,
+        "blank": 7,
+        "comment_only": 2,
+        "code": 24
+      },
+      "halstead_counts": {
+        "n1_distinct_operators": 19,
+        "n2_distinct_operands": 24,
+        "N1_total_operators": 63,
+        "N2_total_operands": 36
+      },
+      "halstead_metrics": {
+        "vocabulary": 43.0,
+        "length": 99.0,
+        "volume": 537.2002107155076,
+        "difficulty": 14.25,
+        "effort": 7655.103002695983,
+        "time_seconds": 425.28350014977684,
+        "bugs": 0.17906673690516922
+      }
+    },
+    "Controllers/UserPanelController.cs": {
+      "type": "cs",
+      "loc": {
+        "physical": 115,
+        "blank": 16,
+        "comment_only": 9,
+        "code": 90
+      },
+      "halstead_counts": {
+        "n1_distinct_operators": 31,
+        "n2_distinct_operands": 65,
+        "N1_total_operators": 335,
+        "N2_total_operands": 203
+      },
+      "halstead_metrics": {
+        "vocabulary": 96.0,
+        "length": 538.0,
+        "volume": 3542.709825387982,
+        "difficulty": 48.40769230769231,
+        "effort": 171494.40716281979,
+        "time_seconds": 9527.4670646011,
+        "bugs": 1.1809032751293274
+      }
+    },
+    "Controllers/AdminController.cs": {
+      "type": "cs",
+      "loc": {
+        "physical": 68,
+        "blank": 6,
+        "comment_only": 4,
+        "code": 58
+      },
+      "halstead_counts": {
+        "n1_distinct_operators": 27,
+        "n2_distinct_operands": 50,
+        "N1_total_operators": 176,
+        "N2_total_operands": 100
+      },
+      "halstead_metrics": {
+        "vocabulary": 77.0,
+        "length": 276.0,
+        "volume": 1729.6330852317926,
+        "difficulty": 27.0,
+        "effort": 46700.0933012584,
+        "time_seconds": 2594.449627847689,
+        "bugs": 0.5765443617439309
+      }
+    },
+    "Models/Rental.cs": {
+      "type": "cs",
+      "loc": {
+        "physical": 41,
+        "blank": 9,
+        "comment_only": 0,
+        "code": 32
+      },
+      "halstead_counts": {
+        "n1_distinct_operators": 17,
+        "n2_distinct_operands": 25,
+        "N1_total_operators": 107,
+        "N2_total_operands": 32
+      },
+      "halstead_metrics": {
+        "vocabulary": 42.0,
+        "length": 139.0,
+        "volume": 749.5321217662478,
+        "difficulty": 10.88,
+        "effort": 8154.909484816776,
+        "time_seconds": 453.05052693426535,
+        "bugs": 0.24984404058874926
+      }
+    },
+    "Models/Car.cs": {
+      "type": "cs",
+      "loc": {
+        "physical": 14,
+        "blank": 1,
+        "comment_only": 0,
+        "code": 13
+      },
+      "halstead_counts": {
+        "n1_distinct_operators": 12,
+        "n2_distinct_operands": 9,
+        "N1_total_operators": 57,
+        "N2_total_operands": 9
+      },
+      "halstead_metrics": {
+        "vocabulary": 21.0,
+        "length": 66.0,
+        "volume": 289.89294990339823,
+        "difficulty": 6.0,
+        "effort": 1739.3576994203895,
+        "time_seconds": 96.63098330113274,
+        "bugs": 0.09663098330113275
+      }
+    },
+    "Models/Users.cs": {
+      "type": "cs",
+      "loc": {
+        "physical": 11,
+        "blank": 1,
+        "comment_only": 0,
+        "code": 10
+      },
+      "halstead_counts": {
+        "n1_distinct_operators": 11,
+        "n2_distinct_operands": 7,
+        "N1_total_operators": 34,
+        "N2_total_operands": 7
+      },
+      "halstead_metrics": {
+        "vocabulary": 18.0,
+        "length": 41.0,
+        "volume": 170.9669250591348,
+        "difficulty": 5.5,
+        "effort": 940.3180878252415,
+        "time_seconds": 52.239893768068974,
+        "bugs": 0.056988975019711605
+      }
+    },
+    "ViewModels/UserPanelViewModel.cs": {
+      "type": "cs",
+      "loc": {
+        "physical": 18,
+        "blank": 3,
+        "comment_only": 0,
+        "code": 15
+      },
+      "halstead_counts": {
+        "n1_distinct_operators": 12,
+        "n2_distinct_operands": 13,
+        "N1_total_operators": 43,
+        "N2_total_operands": 14
+      },
+      "halstead_metrics": {
+        "vocabulary": 25.0,
+        "length": 57.0,
+        "volume": 264.6998028171593,
+        "difficulty": 6.461538461538462,
+        "effort": 1710.3679566647218,
+        "time_seconds": 95.02044203692898,
+        "bugs": 0.08823326760571977
+      }
+    },
+    "Views/Home/Index.cshtml": {
+      "type": "cshtml",
+      "loc": {
+        "physical": 499,
+        "blank": 44,
+        "non_blank": 455
+      }
+    },
+    "Views/Cars/_CarsPartial.cshtml": {
+      "type": "cshtml",
+      "loc": {
+        "physical": 42,
+        "blank": 6,
+        "non_blank": 36
+      }
+    },
+    "Views/UserPanel/Index.cshtml": {
+      "type": "cshtml",
+      "loc": {
+        "physical": 120,
+        "blank": 9,
+        "non_blank": 111
+      }
+    },
+    "Views/Admin/Dashboard.cshtml": {
+      "type": "cshtml",
+      "loc": {
+        "physical": 208,
+        "blank": 8,
+        "non_blank": 200
+      }
+    }
+  },
+  "notes": {
+    "loc": "C# LOC includes code/comment separation; Razor LOC is physical+blank+non-blank only.",
+    "halstead": "Operators=keywords/operators/punctuation; Operands=identifiers+string/number literals; comments ignored."
+  }
+}

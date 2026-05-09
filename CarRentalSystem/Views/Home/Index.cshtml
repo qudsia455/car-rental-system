@@ -1,0 +1,499 @@
+﻿@using Microsoft.AspNetCore.Identity
+@inject UserManager<Users> userManager
+@inject SignInManager<Users> signInManager
+@model IEnumerable<CarRentalSystem.Models.Car>
+
+
+@{
+    ViewData["Title"] = "Car Rental System";
+    Layout = null;
+
+}
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Car Rental System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="~/css/App.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Rampart+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+
+
+</head>
+<body>
+
+    <!-- Toast Container -->
+    <div aria-live="polite" aria-atomic="true" class="position-relative">
+        <div id="toastContainer" class="toast-container position-fixed top-0 end-0 p-3">
+            <!-- Success Toast -->
+            @if (TempData["Success"] != null)
+            {
+                <div class="toast align-items-center text-bg-success border-0 show" role="alert" aria-live="assertive" aria-atomic="true">
+                    <div class="d-flex">
+                        <div class="toast-body">
+                            @Html.Raw(TempData["Success"])
+                        </div>
+                        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+                    </div>
+                </div>
+            }
+
+            <!-- Error Toast -->
+            @if (TempData["Error"] != null)
+            {
+                <div class="toast align-items-center text-bg-danger border-0 show" role="alert" aria-live="assertive" aria-atomic="true">
+                    <div class="d-flex">
+                        <div class="toast-body">
+                            @Html.Raw(TempData["Error"])
+                        </div>
+                        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+    <!-- Navbar start -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand me-auto" href="#hero-section">Car Rental System</a>
+
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Car Rental System</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link active mx-lg-2" aria-current="page" href="#hero-section">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" aria-current="page" href="#mid-section">Collaborators</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="#third-section">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="#about-us">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-lg-2" href="#footer">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Dynamic Login / Manage Profile / Logout -->
+            <div class="d-flex ms-auto">
+                @if (signInManager.IsSignedIn(User))
+                {
+                    <!-- Logged in: show Manage Profile + Logout -->
+                    <a class="manage-btn" asp-controller="UserPanel" asp-action="Index">Manage Profile</a>
+                    <a class="out-btn" asp-controller="Account" asp-action="Logout">Logout</a>
+                }
+                else
+                {
+                    <!-- Not logged in: keep your original login button but functional -->
+                    <a class="login-button" asp-controller="Account" asp-action="Login">
+                        <span class="span">Login</span>
+                        <span class="second">
+                            <svg width="30px"
+                                 height="15px"
+                                 viewBox="0 0 66 43"
+                                 version="1.1"
+                                 xmlns="http://www.w3.org/2000/svg"
+                                 xmlns:xlink="http://www.w3.org/1999/xlink">
+                                <g id="arrow" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                                    <path class="one"
+                                          d="M40.1543933,3.89485454 L43.9763149,0.139296592 C44.1708311,-0.0518420739 44.4826329,-0.0518571125 44.6771675,0.139262789 L65.6916134,20.7848311 C66.0855801,21.1718824 66.0911863,21.8050225 65.704135,22.1989893 L44.677098,42.8607841 C44.4825957,43.0519059 44.1708242,43.0519358 43.9762853,42.8608513 L40.1545186,39.1069479 C39.9575152,38.9134427 39.9546793,38.5968729 40.1481845,38.3998695 L56.9937789,21.8567812 C57.1908028,21.6632968 57.193672,21.3467273 57.0001876,21.1497035 L40.1545208,4.60825197 C39.9574869,4.41477773 39.9546013,4.09820839 40.1480756,3.90117456 Z"
+                                          fill="#FFFFFF"></path>
+                                    <path class="two"
+                                          d="M20.1543933,3.89485454 L23.9763149,0.139296592 C24.1708311,-0.0518420739 24.4826329,-0.0518571125 24.6771675,0.139262789 L45.6916134,20.7848311 C46.0855801,21.1718824 46.0911863,21.8050225 45.704135,22.1989893 L24.677098,42.8607841 C24.4825957,43.0519059 24.1708242,43.0519358 23.9762853,42.8608513 L20.1545186,39.1069479 C19.9575152,38.9134427 19.9546793,38.5968729 20.1481845,38.3998695 L36.9937789,21.8567812 C37.1908028,21.6632968 37.193672,21.3467273 37.0001876,21.1497035 L20.1545208,4.60825197 C19.9574869,4.41477773 19.9546013,4.09820839 20.1480756,3.90117456 Z"
+                                          fill="#FFFFFF"></path>
+                                    <path class="three"
+                                          d="M0.154393339,3.89485454 L3.97631488,0.139296592 C4.17083111,-0.0518420739 4.48263286,-0.0518571125 4.67716753,0.139262789 L25.6916134,20.7848311 C26.0855801,21.1718824 26.0911863,21.8050225 25.704135,22.1989893 L4.67709797,42.8607841 C4.48259567,43.0519059 4.17082418,43.0519358 3.97628526,42.8608513 L0.154518591,39.1069479 C-0.0424848215,38.9134427 -0.0453206733,38.5968729 0.148184538,38.3998695 L16.9937789,21.8567812 C17.1908028,21.6632968 17.193672,21.3467273 17.0001876,21.1497035 L0.15452076,4.60825197 C-0.0425130651,4.41477773 -0.0453986756,4.09820839 0.148075568,3.90117456 Z"
+                                          fill="#FFFFFF"></path>
+                                </g>
+                            </svg>
+                        </span>
+                    </a>
+                }
+            </div>
+
+            <button class="navbar-toggler pe-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+    <!-- End navbar -->
+
+    <!-- Hero section -->
+    <section class="hero-section" id="hero-section">
+        <div id="carouselExample" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+
+            <div class="carousel-indicators custom-indicators">
+                <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="4" aria-label="Slide 5"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="/images/one.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption custom-caption left-center">
+                        <h2>Our expanding collection</h2>
+                        <p>Find the perfect ride for your journey</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="/images/luxury.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption custom-caption right-center">
+                        <h2>Drive in style</h2>
+                        <p>Premium cars at affordable prices</p>
+                    </div>
+
+                </div>
+                <div class="carousel-item">
+                    <img src="/images/2.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption custom-caption center-middle">
+                        <h2>Reliable & Safe</h2>
+                        <p>Flawless cars , primed for every drive</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="/images/easy.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption custom-caption bottom-right">
+                        <h2>Seamless booking</h2>
+                        <p>Reserve your car in seconds</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="/images/last.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption custom-caption top-right">
+                        <h2>Anytime, Anywhere</h2>
+                        <p>Your journey , always within reach</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    <!-- End hero section -->
+
+    <!-- Mid section -->
+    <section class="mid-section" id="mid-section">
+        <h1 class="fade-in">Major Collaborators</h1>
+        <div class="card1">
+            <div class="card-content">
+                <div class="circle">
+                    <img src="https://1000logos.net/wp-content/uploads/2018/02/Ford-Logo.png" alt="Ford Logo">
+                </div>
+                <span class="name-col">Ford</span>
+                <span>Innovative designs and reliable vehicles for every journey.</span>
+            </div>
+        </div>
+        <div class="card1">
+            <div class="card-content">
+                <div class="circle">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/BMW.svg/200px-BMW.svg.png" alt="BMW Logo">
+                </div>
+                <span class="name-col">BMW</span>
+                <span>Performance combined with German engineering.</span>
+            </div>
+        </div>
+        <div class="card1">
+            <div class="card-content">
+                <div class="circle">
+                    <img src="/images/pp.png" alt="BMW Logo">
+                </div>
+                <span class="name-col">Porsche</span>
+                <span>Precision engineering and timeless performance.</span>
+            </div>
+        </div>
+    </section>
+    <!-- End mid section -->
+
+    <!-- 3rd section -->
+    <section class="third-section" id="third-section">
+        <div class="row">
+            <!-- Left side (title + list group) -->
+            <div class="col-md-6 list-container d-flex flex-column align-items-center justify-content-center text-center list-container">
+                <h1 class=" fade-in mt-5">Our service</h1>
+                <h1 class="fade-in mb-5">Get your ride with just a few clicks</h1>
+                <div class="list-group w-75">
+                    <button type="button" class="list-group-item list-group-item-action active" aria-current="true">
+                        Select your desired car brand
+                    </button>
+                    <button type="button" class="list-group-item list-group-item-action" onclick="showLogo('porsche')">PORSCHE</button>
+                    <button type="button" class="list-group-item list-group-item-action" onclick="showLogo('toyota')">TOYOTA</button>
+                    <button type="button" class="list-group-item list-group-item-action" onclick="showLogo('bmw')">Bayerische Motoren Werke BMW</button>
+                    <button type="button" class="list-group-item list-group-item-action" onclick="showLogo('ford')">FORD</button>
+                    <button type="button" class="list-group-item list-group-item-action" onclick="showLogo('mercedes')">MERCEDES</button>
+                </div>
+            </div>
+
+            <div class="col-md-6 d-flex flex-column align-items-center justify-content-end text-center img-container">
+                <div id="logo-display" class="mb-4 ml-3">
+                    <!-- Logo -->
+                </div>
+                <button id="confirm-btn" class="btn btn-dark d-none">Select</button>
+            </div>
+        </div>
+    </section>
+    <!--End 3rd section-->
+    <!-- Cars section -->
+    <!-- Porsche section -->
+    <section class="fade-in cars-cards-section py-5" id="porsche-cards-section" style="display:none;">
+        <h1 class="text-center mb-5">Available Cars of Your Selected Brand</h1>
+        <div id="porsche-carousel" class="carousel slide" data-bs-interval="false">
+            <div id="porsche-carousel-inner" class="carousel-inner"></div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#porsche-carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-transparent"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#porsche-carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-transparent"></span>
+            </button>
+        </div>
+    </section>
+    <!-- End Porsche section -->
+    <!-- Toyota section -->
+    <section class="fade-in cars-cards-section py-5" id="toyota-cards-section" style="display:none;">
+        <h1 class="text-center mb-5">Available Cars of Your Selected Brand</h1>
+        <div id="toyota-carousel" class="carousel slide" data-bs-interval="false">
+            <div id="toyota-carousel-inner" class="carousel-inner"></div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#toyota-carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-transparent"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#toyota-carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-transparent"></span>
+            </button>
+        </div>
+    </section>
+    <!-- End Toyota section -->
+    <!-- BMW section -->
+    <section class="fade-in cars-cards-section py-5" id="bmw-cards-section" style="display:none;">
+        <h1 class="text-center mb-5">Available Cars of Your Selected Brand</h1>
+        <div id="bmw-carousel" class="carousel slide" data-bs-interval="false">
+            <div id="bmw-carousel-inner" class="carousel-inner"></div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#bmw-carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-transparent"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#bmw-carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-transparent"></span>
+            </button>
+        </div>
+    </section>
+    <!-- End BMW section -->
+    <!-- Ford section -->
+    <section class="fade-in cars-cards-section py-5" id="ford-cards-section" style="display:none;">
+        <h1 class="text-center mb-5">Available Cars of Your Selected Brand</h1>
+        <div id="ford-carousel" class="carousel slide" data-bs-interval="false">
+            <div id="ford-carousel-inner" class="carousel-inner"></div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#ford-carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-transparent"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#ford-carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-transparent"></span>
+            </button>
+        </div>
+    </section>
+    <!-- End Ford section -->
+    <!-- Mercedes section -->
+    <section class="fade-in cars-cards-section py-5" id="mercedes-cards-section" style="display:none;">
+        <h1 class="text-center mb-5">Available Cars of Your Selected Brand</h1>
+        <div id="mercedes-carousel" class="carousel slide" data-bs-interval="false">
+            <div id="mercedes-carousel-inner" class="carousel-inner"></div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#mercedes-carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-transparent"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#mercedes-carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-transparent"></span>
+            </button>
+        </div>
+    </section>
+    <!-- End Mercedes section -->
+    <!--End cars section -->
+
+    <!-- Book now pop up section -->
+    <div id="bookingModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+
+            <!-- Car info -->
+            <img id="modal-car-img" src="" alt="Car Image" class="modal-car-img">
+            <h2 id="modal-car-name"></h2>
+
+            <!-- Booking Form -->
+            <form asp-action="Book" asp-controller="Home" method="post" id="bookingForm">
+                <input type="hidden" name="CarName" id="hidden-car-name">
+
+                <p id="price-per-day" style="display:none;"></p>
+
+                <div class="form-group">
+                    <input type="text" name="Address" id="address" required>
+                    <label for="address">Address</label>
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="Phone" id="phone" required>
+                    <label for="phone">Phone</label>
+                </div>
+                <div class="form-group">
+                    <input type="number" name="Days" id="rental-days" min="1" required>
+                    <label for="rental-days">Number of Days</label>
+                </div>
+                <div class="form-group">
+                    <input type="number" name="Cost" id="rental-cost" readonly>
+                    <label for="rental-cost">Cost ($)</label>
+                </div>
+
+                <div id="errors" style="display:none;color:red;"></div>
+                <button type="submit" class="submit-btn">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+    <!-- End book now section -->
+
+    <!-- Return car pop up section -->
+    <div id="returnModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+
+            <!-- Car info -->
+            <img id="modal-car-img" src="" alt="Car Image" class="modal-car-img">
+            <h2 id="modal-car-name"></h2>
+
+            <!-- Return form -->
+            <form asp-action="Return" asp-controller="Home" method="post" id="returnForm">
+                <div class="form-group">
+                    <input type="text" name="rentalId" id="rental-id" required>
+                    <label for="rental-id">Your Rental ID</label>
+                </div>
+                <div class="form-group">
+                    <input type="text" name="phone" id="phone-number" required>
+                    <label for="phone-number">Booking Phone number</label>
+                </div>
+                <button type="submit" class="confirm-return-btn">Confirm Return</button>
+            </form>
+        </div>
+    </div>
+    <!-- End Return car section -->
+
+    <!-- About us section -->
+    <section class="about-us py-5" id="about-us">
+        <div class="container">
+            <!-- First Featurette -->
+            <div class="row featurette align-items-center mb-5">
+                <div class="col-md-7">
+                    <h2 class="featurette-heading fw-bold">
+                        <span class="fade-in journey">
+                            The journey</span>
+                                <span class="fade-in text-muted"><br><br>Started in 2007, we were a small team with a big vision.</span>
+                    </h2>
+                    <p class="fade-in lead">A decade later, that vision is a reality. As we drive toward 2025, we're still powered by the same passion for innovation that started it all.</p>
+                </div>
+                <div class="col-md-5">
+                    <img src="/images/one box.jpg" class="img-fluid mx-auto d-block rounded img-sheesh" alt="Placeholder">
+                </div>
+            </div>
+
+            <hr class="featurette-divider">
+
+            <!-- Second Featurette -->
+            <div class="row featurette align-items-center">
+                <div class="col-md-7 order-md-2 some-sheesh">
+                    <h2 class="featurette-heading fw-bold">
+                        <span class="fade-in journey">
+                            Driven by excellence</span><span class="fade-in text-muted"><br><br>Our story is simple: we're obsessed with quality.</span>
+                    </h2>
+                    <p class="fade-in lead">From the keys in your hand to the miles ahead, we are your trusted partner on the road.</p>
+                </div>
+                <div class="col-md-5 order-md-1">
+                    <img src="/images/two box.jpg" class="img-fluid mx-auto d-block rounded img-sheesh" alt="Placeholder">
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- End About us section -->
+
+    <!-- Footer section -->
+    <footer class="footer text-light py-5" id="footer">
+        <div class="container">
+            <div class="footer-sections">
+
+                <!-- About -->
+                <div class="footer-box1">
+                    <h5 class="fw-bold">Car Rental System</h5>
+                    <p class="small">Your trusted partner for luxury and affordable car rentals. Drive with comfort and confidence.</p>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-box2">
+                    <h5 class="fw-bold">Contact</h5>
+                    <ul class="list-unstyled small">
+                        <li>Email: <a href="mailto:info@carrental.com" class="text-decoration-none text-light">info@carrental.com</a></li>
+                        <li>Phone: +123 456 789</li>
+                        <li>Address: 123 Main Street, City</li>
+                    </ul>
+                </div>
+
+                <!-- Social Links -->
+                <div class="footer-box3">
+                    <h5 class="fw-bold mb-3">Follow Us</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="social-link"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin fa-lg"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="border-secondary">
+
+            <div class="text-center small">
+                © 2025 Car Rental System. Made by Zain Chaudhry.
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer section -->
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+    </script>
+
+    <script src="~/js/App.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.querySelectorAll('.toast').forEach(function (toastEl) {
+            var toast = new bootstrap.Toast(toastEl, { delay: 5000 });
+            toast.show();
+        });
+    </script>
+</body>
+</html>
