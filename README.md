@@ -25,4 +25,4 @@ A full-stack car rental management application built with ASP.NET Core MVC and S
 
 ## Author
 
-Zain Chaudhry — Software Engineering Student, University of Gujrat
+Qudsia Mazhar — Software Engineering Student
